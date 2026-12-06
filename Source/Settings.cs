@@ -8,8 +8,8 @@ namespace _1001_MorePreciousMineralsContinued
 {
     public class Settings : ModSettings
     {
-        private const int MinimumPercentIncrease = 0;
-        private const int MaximumPercentIncrease = 500;
+        public const int MinimumPercentIncrease = 0;
+        public const int MaximumPercentIncrease = 500;
         private const string PercentIncreaseSettingKey = "MorePreciousMineralsContinued.percentIncrease";
 
         public int percentIncrease = 50;
@@ -93,8 +93,8 @@ namespace _1001_MorePreciousMineralsContinued
             float sliderValue = Widgets.HorizontalSlider(
                 new Rect(sliderX, inRect.yMin + 16f, sliderWidth, 16f),
                 settings.percentIncrease,
-                MinimumPercentIncrease,
-                MaximumPercentIncrease,
+                Settings.MinimumPercentIncrease,
+                Settings.MaximumPercentIncrease,
                 false,
                 null,
                 "0%",
@@ -115,8 +115,8 @@ namespace _1001_MorePreciousMineralsContinued
                 percentIncreaseBuffer);
 
             if (int.TryParse(percentIncreaseBuffer.Trim(), out int parsedValue)
-                && parsedValue >= MinimumPercentIncrease
-                && parsedValue <= MaximumPercentIncrease)
+                && parsedValue >= Settings.MinimumPercentIncrease
+                && parsedValue <= Settings.MaximumPercentIncrease)
             {
                 settings.percentIncrease = parsedValue;
             }

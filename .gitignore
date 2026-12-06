@@ -1,0 +1,7 @@
+# Visual Studio caches
+.vs/
+**/.vs/
+
+# .NET build output
+**/bin/
+**/obj/

@@ -6,20 +6,26 @@
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>This mod allows you to find larger mineral lumps using the Long Range Mineral Scanner.
+	<description>Increases the total-value range of precious mineral lumps generated through the Long-Range Mineral Scanner.
 
-	By default, the center value of mineral lumps is increased by 50%. You can configure the increase from 0% to 500% in the mod settings.
+	Configure Percent Increase in Mod settings (0-500%, default 50%). The percentage scales the center of the generated value range while preserving its original 3,000-value spread.
 
-	Git: https://github.com/papercrane1001/-1001-MorePreciousMineralsContinued
+	Examples:
+	0%: 3,500-6,500
+	50% (default): 6,000-9,000
+	100%: 8,500-11,500
+	500%: 28,500-31,500
 
-	Like my mod? Donate at:
-	https://ko-fi.com/papercrane1001
+	Settings are saved and restored with the game. Changes update the PreciousLump generation definition; already-generated mineral lumps are not recalculated retroactively.
 
-	I use the MIT license: https://opensource.org/licenses/MIT
-	which mostly says that if you use my code, please give me credit.
+	RimWorld 1.7 only.
 
-	Version 1.1.5
-	Original credit to prophetly
-	For RimWorld 1.7 only
+	Original mod author: papercrane1001
+	Original credit: prophetly
+	Original project: https://github.com/papercrane1001/-1001-MorePreciousMineralsContinued
+	RimWorld 1.7 source maintenance: https://github.com/RimWorldLilly/-1001-MorePreciousMineralsContinued
+	Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=2564097416
+
+	MIT License. See About/License.txt for the full license text.
 	</description>
 </ModMetaData>

@@ -69,24 +69,54 @@ namespace _1001_MorePreciousMineralsContinued
 
         public override void DoSettingsWindowContents(Rect inRect)
         {
+            Rect labelRect = new Rect(inRect.xMin, inRect.yMin, 100f, 32f);
             Widgets.Label(
-                new Rect(inRect.xMin, inRect.yMin, 100f, 32f),
+                labelRect,
                 "MorePreciousMineralsContinued.percentIncrease".Translate());
+            TooltipHandler.TipRegion(
+                labelRect,
+                "MorePreciousMineralsContinued.percentIncreaseTooltip".Translate());
 
             if (percentIncreaseBuffer == null)
             {
                 percentIncreaseBuffer = settings.percentIncrease.ToString();
             }
 
+            // Keep the slider immediately to the left of the numeric text field.
+            // Both controls modify the same persisted setting.
+            const float textFieldWidth = 72f;
+            const float controlGap = 8f;
+            float textFieldX = inRect.xMax - textFieldWidth;
+            float sliderX = inRect.xMin + 110f;
+            float sliderWidth = Mathf.Max(60f, textFieldX - sliderX - controlGap);
+
+            float sliderValue = Widgets.HorizontalSlider(
+                new Rect(sliderX, inRect.yMin + 16f, sliderWidth, 16f),
+                settings.percentIncrease,
+                MinimumPercentIncrease,
+                MaximumPercentIncrease,
+                false,
+                null,
+                "0%",
+                "500%",
+                1f);
+
+            int sliderPercent = Mathf.RoundToInt(sliderValue);
+            if (sliderPercent != settings.percentIncrease)
+            {
+                settings.percentIncrease = sliderPercent;
+                percentIncreaseBuffer = sliderPercent.ToString();
+            }
+
             // Keep the text buffer intact while the user is typing. Incomplete
             // or out-of-range text must not overwrite the last valid setting.
             percentIncreaseBuffer = Widgets.TextField(
-                new Rect(inRect.xMin + 110f, inRect.yMin, 100f, 32f),
+                new Rect(textFieldX, inRect.yMin, textFieldWidth, 32f),
                 percentIncreaseBuffer);
 
             if (int.TryParse(percentIncreaseBuffer.Trim(), out int parsedValue)
-                && parsedValue >= 0
-                && parsedValue <= 500)
+                && parsedValue >= MinimumPercentIncrease
+                && parsedValue <= MaximumPercentIncrease)
             {
                 settings.percentIncrease = parsedValue;
             }

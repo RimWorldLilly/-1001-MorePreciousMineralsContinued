@@ -26,6 +26,13 @@
 	RimWorld 1.7 source maintenance: https://github.com/RimWorldLilly/-1001-MorePreciousMineralsContinued
 	Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=2564097416
 
+	한국어 설명:
+	장거리 광물 스캐너로 생성되는 귀중한 광물 덩어리의 총 가치 범위를 높입니다.
+	모드 설정의 증가율(0~500%, 기본값 50%)로 조절할 수 있습니다.
+	설정 화면에서 슬라이더 또는 숫자 입력칸을 사용할 수 있습니다. 슬라이더는 숫자 입력칸 왼쪽에 있습니다.
+	증가율은 가치 범위의 중심값에 반영되며, 범위 폭은 유지됩니다. 이미 생성된 광물 덩어리에는 소급 적용되지 않습니다.
+	림월드 1.7 전용입니다.
+
 	MIT License. See About/License.txt for the full license text.
 	</description>
 </ModMetaData>

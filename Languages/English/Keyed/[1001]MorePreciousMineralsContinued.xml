@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 	<MorePreciousMineralsContinued.ModName>[1001] More Precious Minerals (Continued)</MorePreciousMineralsContinued.ModName>
-	<MorePreciousMineralsContinued.percentIncrease>Percent Increase</MorePreciousMineralsContinued.percentIncrease>
+	<MorePreciousMineralsContinued.percentIncrease>Percent Increase (%)</MorePreciousMineralsContinued.percentIncrease>
+	<MorePreciousMineralsContinued.percentIncreaseTooltip>Adjust the value increase from 0% to 500% using the slider or the numeric field. The default is 50%.</MorePreciousMineralsContinued.percentIncreaseTooltip>
 </LanguageData>

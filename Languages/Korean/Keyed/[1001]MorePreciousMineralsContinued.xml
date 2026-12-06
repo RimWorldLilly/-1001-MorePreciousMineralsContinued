@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<MorePreciousMineralsContinued.ModName>[1001] 귀중한 광물 가치 증가</MorePreciousMineralsContinued.ModName>
+	<MorePreciousMineralsContinued.percentIncrease>증가율 (%)</MorePreciousMineralsContinued.percentIncrease>
+	<MorePreciousMineralsContinued.percentIncreaseTooltip>0~500% 범위에서 증가율을 설정합니다. 왼쪽 슬라이더를 움직이거나 오른쪽 숫자 입력칸에 직접 입력할 수 있습니다. 기본값은 50%입니다. 이 설정은 새로 생성되는 광물 덩어리에 적용되며, 이미 생성된 덩어리에는 소급 적용되지 않습니다.</MorePreciousMineralsContinued.percentIncreaseTooltip>
+</LanguageData>

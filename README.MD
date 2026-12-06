@@ -5,6 +5,7 @@ RimWorld 1.7-only continuation of **More Precious Minerals**. This mod increases
 - **Default increase:** 50%
 - **Configurable range:** 0–500% (whole-number percentages)
 - **Setting location:** Options → Mod settings → [1001] More Precious Minerals (Continued)
+- **Controls:** a 0–500% slider with a numeric input field to its right
 - **Supported RimWorld version:** 1.7
 
 ## Features
@@ -15,7 +16,7 @@ This changes the generated lump's total-value range. It does not directly change
 
 ## Settings
 
-**Percent Increase** accepts an integer from **0 to 500**. The default is **50**.
+**Percent Increase** accepts an integer from **0 to 500**. The default is **50**. Use the slider to the left of the numeric input field, or type a value directly into the field. Both controls update the same setting.
 
 The range is calculated as follows:
 
@@ -97,7 +98,7 @@ The project resolves the game root from `$(MSBuildProjectDirectory)`. Do not pas
 
 ## 기능 및 설정
 
-설정의 **Percent Increase**에서 증가율을 0~500 사이의 정수로 지정할 수 있습니다. 기본값은 50%입니다.
+설정의 **증가율 (%)**에서 0~500 사이의 정수를 지정할 수 있습니다. 기본값은 50%입니다. 왼쪽 슬라이더를 움직이거나 오른쪽 숫자 입력칸에 직접 값을 입력할 수 있으며, 두 입력 방식은 같은 설정값을 사용합니다.
 
 이 설정은 광물 덩어리 생성에 사용되는 `PreciousLump`의 가치 범위 중심값을 증가시킵니다. 최소값과 최대값 사이의 폭(총 3,000)은 그대로 유지됩니다.
 
